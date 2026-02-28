@@ -1,0 +1,17 @@
+participant_id,session,block_number,trial_number,study_string,probe_letter,trial_type,circle_color,correct_response,participant_response,correct,reaction_time_ms
+01,1,0,1,SHMX,S,target,gray,1,,False,
+01,1,0,2,LGBR,G,target,gray,1,,False,
+01,1,0,3,VZJT,J,target,gray,1,1,True,1248.07
+01,1,0,4,VKTN,F,lure,red,2,2,True,2562.5
+01,1,0,5,ZMRG,H,lure,red,2,2,True,1133.3
+01,1,0,6,GQSX,X,target,gray,1,1,True,1115.48
+01,1,0,7,JHLX,V,lure,red,2,1,False,931.13
+01,1,0,8,FSPQ,N,lure,red,2,2,True,1099.52
+01,1,1,1,DWHN,W,target,gray,1,2,False,831.73
+01,1,1,2,RQMX,M,target,gray,1,2,False,466.64
+01,1,1,3,BFMP,P,target,gray,1,,False,
+01,1,1,4,FCJT,T,target,gray,1,2,False,1082.94
+01,1,1,5,ZCTQ,Q,target,gray,1,,False,
+01,1,1,6,JWXZ,R,lure,red,2,2,True,665.67
+01,1,1,7,PJBW,W,target,gray,1,1,True,1196.53
+01,1,1,8,TKWD,V,lure,red,2,1,False,998.87

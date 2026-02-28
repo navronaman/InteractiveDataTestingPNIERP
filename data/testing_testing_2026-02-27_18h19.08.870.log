@@ -1,0 +1,22 @@
+4.8348 	ERROR 	'0.0039, 0.0039, 0.0039' is not a valid rgb color
+4.8468 	WARNING 	User requested fullscreen with size [1920 1080], but screen is actually [1920, 1200]. Using actual size
+4.3096 	DATA 	Keypress: 1
+8.0606 	DATA 	Keypress: 1
+21.2764 	DATA 	Keypress: 1
+62.6566 	DATA 	Keypress: lalt
+69.2016 	DATA 	Mouse: Right button down, pos=(1191,536)
+69.3296 	DATA 	Mouse:  Right button up, pos=(1191,536)
+70.4955 	DATA 	Mouse: Left button down, pos=(572,298)
+70.7134 	DATA 	Mouse:  Left button up, pos=(572,298)
+73.7631 	DATA 	Keypress: escape
+76.6221 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+76.6326 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+76.6326 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+76.6326 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+76.6326 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+76.6326 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+76.6326 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+76.6326 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+76.6326 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+76.6326 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+76.6326 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.

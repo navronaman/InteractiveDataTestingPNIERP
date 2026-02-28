@@ -1,0 +1,19 @@
+**Speaker 1:** ...from English consonants.
+**Speaker 2:** Okay.
+**Speaker 1:** And then it shows another single letter on the screen. That single letter either is in that four-string or isn't, okay?
+**Speaker 2:** Okay.
+**Speaker 1:** We need code that... we also on the four-string and on the single letter, we have a dot that is some shade of black or white, okay? We need the dot to change based on whether the single letter is in the string or not.
+**Speaker 2:** And on that dot we put the photo sensor, right?
+**Speaker 1:** Right, that's where we put the photo sensor.
+**Speaker 2:** Okay.
+**Speaker 1:** And then, um, we need... and then there's another procedure within the code where they click a keyboard, one or two. One just...
+**Speaker 2:** ...if the same... if the letter is there...
+**Speaker 1:** ...is the letter is there, two the letter is not there. Okay, so we need the one and two to be coded so that it's correct versus incorrect, 'cause we're not getting that data right now.
+**Speaker 2:** We are not doing the J and the F like we used to do for that. We're doing one and two. Okay.
+**Speaker 1:** No, no, no. One and two. One and two exclusively. But right now, all it's capturing is one and two. It's not looking at... one and two don't appear to be assigned to anything, okay, other than that it captures. And so it's not actually capturing whether the correct answer was one or the correct answer was two.
+**Speaker 2:** So we need to code it in such a way that if it says one, we know it's associated with this... the letter was available at the study string, yeah.
+**Speaker 1:** Exactly. So when... when the square is white, it's a one, and when the square is black—or the circle is black—it's a two. And that should correlate. And then when the square is white and the person hits a one, that's correct. When the square is white, the person hits a two, that's wrong. And vice versa for the... and I'm saying square, but you know that I mean circle.
+**Speaker 2:** It's circle, yeah.
+**Speaker 1:** Um, and that's all we need. That's... we're at that point. We're capturing everything else. I managed to get the code in to capture the actual study strings. Um, and so basically what happens right now is after PsychoPy outputs the data file, we have to go in and look to see if the study string, the four-digit string, contains the probe or not, and then determine whether their answer matches one or two.
+**Speaker 2:** Okay. Let me tell him this entire thing and let me see which... what thing he starts working on. At the end of the day when he stops working, I'll let you know what the progress is and I'll let you know where it stopped. What I can do is I can maybe ask him for a second time if needed and I can tell him that before the spring break starts, just let's do this much. And meanwhile Dr. Charles can start doing that as well, and then...
+**Speaker 1:** Yeah, I...
